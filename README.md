@@ -1,16 +1,15 @@
-## Hi there 👋
+# DMZ880
 
-<!--
-**DMZ880/DMZ880** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Web and Android developer and DAM graduate. Building learning tools and interactive applications.
 
-Here are some ideas to get you started:
+## Current projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[CLPS Lunar Mission Browser](https://github.com/saam-rk/larping-masters-space-apps)** — NASA Space Apps Challenge team project exploring lunar landing sites.
+- **Basque learning app** — Windows and Android app with exercises, spaced repetition and progress tracking.
+- **[VitalSync](https://github.com/DMZ880/VitalSync)** — Android medication and dose tracker.
+
+## Stack
+
+- **Web:** TypeScript, React, Three.js, PHP, HTML/CSS.
+- **Android & desktop:** Kotlin, Java, SQLite.
+- **Tools:** Git, GitHub Actions, Android Studio, Gradle, Vite, Codex.
