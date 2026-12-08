@@ -5,7 +5,7 @@ Web and Android developer and DAM graduate. Building learning tools and interact
 ## Current projects
 
 - **[CLPS Lunar Mission Browser](https://github.com/saam-rk/larping-masters-space-apps)** — NASA Space Apps Challenge team project exploring lunar landing sites.
-- **Basque learning app** — Windows and Android app with exercises, spaced repetition and progress tracking.
+- **Basque learning app** — Windows app with exercises, spaced repetition and progress tracking.
 - **[VitalSync](https://github.com/DMZ880/VitalSync)** — Android medication and dose tracker.
 
 ## Stack
