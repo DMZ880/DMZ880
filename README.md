@@ -1,6 +1,6 @@
 [![Diego Mozo Zapata · Desarrollador de software junior · Ver porfolio](./mozzap.jpg)](https://mozzap-portfolio.pages.dev/)
 
-**[Ver porfolio ↗](https://mozzap-portfolio.pages.dev/)**　·　[Descargar CV (PDF)](https://mozzap-portfolio.pages.dev/assets/cv-diego-mozo-zapata.pdf)　·　[LinkedIn](https://www.linkedin.com/in/diego-mozo-zapata-7584ba368/)
+**[Ver porfolio](https://mozzap-portfolio.pages.dev/)**　·　[Descargar CV (PDF)](https://mozzap-portfolio.pages.dev/assets/cv-diego-mozo-zapata.pdf)　·　[LinkedIn](https://www.linkedin.com/in/diego-mozo-zapata-7584ba368/)
 
 
 ## Proyectos seleccionados
