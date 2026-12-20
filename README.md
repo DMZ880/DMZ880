@@ -18,7 +18,7 @@ Aplicación de gestión de medicamentos, recordatorios de tomas y control de inv
 
 Aplicación para el aprendizaje del euskera mediante ejercicios interactivos, repaso espaciado y seguimiento del progreso.
 
-[Ver código](https://github.com/DMZ880/euskera-app)
+[Ver código](https://github.com/DMZ880/euskera-app) · [Descargar para Windows](https://github.com/DMZ880/euskera-app/releases/latest)
 
 ### [CLPS Lunar Mission Browser](https://mozzap-portfolio.pages.dev/lunar.html) · NASA Space Apps 2026
 
