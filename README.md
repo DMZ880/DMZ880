@@ -1,27 +1,29 @@
-[![Diego Mozo Zapata · Desarrollador de software junior · Ver porfolio](./mozzap.jpg)](https://mozzap-portfolio.pages.dev/)
+[![Diego Mozo Zapata · Desarrollador de software junior](./mozzap.jpg)](https://mozzap-portfolio.pages.dev/)
 
 **[Ver porfolio](https://mozzap-portfolio.pages.dev/)**　·　[Descargar CV (PDF)](https://mozzap-portfolio.pages.dev/assets/cv-diego-mozo-zapata.pdf)　·　[LinkedIn](https://www.linkedin.com/in/diego-mozo-zapata-7584ba368/)
-
 
 ## Proyectos seleccionados
 
 ### [VitalSync](https://mozzap-portfolio.pages.dev/vitalsync.html) · Android
+
 `Java` `SQLite` `AlarmManager`
 
-Diseñé esta aplicación para que el inventario de medicamentos refleje las tomas reales. Al confirmar una dosis, la aplicación registra la hora y actualiza las existencias en una sola transacción. Si se omite la toma, el inventario se mantiene.
+Aplicación de gestión de medicamentos, recordatorios de tomas y control de inventario.
 
 [Ver código](https://github.com/DMZ880/VitalSync) · [Descargar APK](https://github.com/DMZ880/VitalSync/releases/latest)
 
 ### [Euskera](https://mozzap-portfolio.pages.dev/euskera.html) · Windows
+
 `Kotlin` `Compose` `FSRS`
 
-Quería retomar el estudio del euskera sin tener que decidir qué repasar cada día. Estoy creando una aplicación que combina ejercicios con corrección y tarjetas de repaso espaciado. El progreso se guarda en el equipo.
+Aplicación para el aprendizaje del euskera mediante ejercicios interactivos, repaso espaciado y seguimiento del progreso.
 
 [Ver código](https://github.com/DMZ880/euskera-app)
 
 ### [CLPS Lunar Mission Browser](https://mozzap-portfolio.pages.dev/lunar.html) · NASA Space Apps 2026
+
 `JPL Horizons` `React` `Three.js`
 
-¿Dónde se verían el Sol y la Tierra desde un punto de alunizaje? En un equipo de tres, me encargué de la parte científica y de los datos. Usamos las posiciones de JPL Horizons para representar ambos cuerpos en una escena 3D.
+Explorador 3D de la superficie lunar que permite visualizar la posición del Sol y la Tierra desde distintos puntos de alunizaje.
 
 [Ver código del equipo](https://github.com/saam-rk/larping-masters-space-apps) · [Probar la demo](https://larping-masters-space-apps.vercel.app/)
