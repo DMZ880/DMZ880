@@ -2,9 +2,6 @@
 
 **[Ver porfolio ↗](https://mozzap-portfolio.pages.dev/)**　·　[Descargar CV (PDF)](https://mozzap-portfolio.pages.dev/assets/cv-diego-mozo-zapata.pdf)　·　[LinkedIn](https://www.linkedin.com/in/diego-mozo-zapata-7584ba368/)
 
-Soy Diego, de Salamanca. Antes de escribir código, montaba torres de alta tensión. Ahora desarrollo aplicaciones con **Java y Kotlin** y estoy terminando el Grado Superior en Desarrollo de Aplicaciones Multiplataforma (DAM).
-
-Durante mis prácticas en **AlfaIOT** desarrollé módulos en **Python** para gestionar un almacén del sector aeronáutico con **Odoo Enterprise**.
 
 ## Proyectos seleccionados
 
